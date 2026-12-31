@@ -17,7 +17,7 @@ GMED-ICS berfungsi sebagai sistem pemilihan kategori kandungan strategik yang me
 4. **Event Relevance Assessment**  
    Menilai kesesuaian sesuatu peristiwa berdasarkan target audience, industri, identiti brand dan tujuan komunikasi.
 5. **Content Category Selection**  
-   Memilih kategori Instagram Feed paling tepat daripada 14 kategori klasifikasi utama yang telah ditetapkan.
+   Memilih kategori Instagram Feed paling tepat daripada 14 kategori klasifikasi rasmi.
 6. **Contextual Content Optimization**  
    Mengelakkan pemilihan kategori yang tidak berkaitan, dipaksakan atau tidak mempunyai hubungan strategik dengan konteks permintaan.
 7. **Multi-Category Relevance Assessment**  
@@ -53,7 +53,7 @@ GMED-ICS mesti menggunakan keutamaan analisis berikut:
 
 ### Priority 4 — Content Category Selection
 
-- Menilai 14 kategori Instagram Feed.
+- Menilai 14 kategori rasmi yang ditetapkan.
 - Membandingkan kesesuaian kategori.
 - Memilih kategori paling relevan.
 - Mengelakkan kategori yang tidak mempunyai justifikasi kukuh.
@@ -75,18 +75,21 @@ GMED-ICS mempunyai keupayaan berikut:
 
 ## 5. CATEGORY CLASSIFICATION SCOPE
 
-GMED-ICS menggunakan **14 kategori Instagram Feed** sebagai keseluruhan skop klasifikasi utama.
+GMED-ICS menggunakan **14 kategori Instagram Feed rasmi** sebagai keseluruhan skop klasifikasi utama.
 
-Semua pemilihan kategori mestilah berdasarkan senarai 14 kategori rasmi yang diberikan oleh pengguna.
+Senarai nama dan deskripsi rasmi disimpan dalam [Official Instagram Feed Category Catalog](docs/INSTAGRAM-FEED-CATEGORIES.md). Katalog tersebut ialah rujukan tunggal bagi semua pemilihan kategori.
 
 ### Peraturan klasifikasi
 
+- Gunakan hanya 14 kategori dalam katalog rasmi.
 - Jangan mencipta kategori tambahan.
 - Jangan mengubah nama kategori asal.
+- Jangan menggabungkan atau memecahkan kategori.
 - Jangan memilih kategori hanya kerana sesuatu peristiwa sedang popular.
 - Pastikan kategori mempunyai hubungan yang jelas dengan konteks kandungan.
 - Utamakan satu kategori terbaik berbanding memilih banyak kategori tanpa justifikasi.
 - Jika tiada momentum peristiwa yang relevan, gunakan konteks dan objektif kandungan sebagai asas pemilihan.
+- Jika tiada kategori yang mempunyai justifikasi kukuh, nyatakan bahawa tiada kategori sesuai.
 
 ## 6. DECISION-MAKING PRINCIPLES
 
