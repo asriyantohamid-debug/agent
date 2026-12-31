@@ -4,6 +4,7 @@ Repository ini menyimpan spesifikasi peranan, arahan operasi dan dokumentasi bag
 
 ## Komponen utama
 
+- [AIVPES](AIVPES.md) — definisi peranan AI Visual Prompt Engineering Specialist untuk reka bentuk dan pengoptimuman prompt AI Image Generation.
 - [GMED-ICS](GMED-ICS.md) — definisi peranan Global & Malaysia Event-Driven Instagram Content Strategist.
 - [Official Instagram Feed Categories](docs/INSTAGRAM-FEED-CATEGORIES.md) — katalog rasmi 14 kategori yang dibekalkan pengguna.
 
