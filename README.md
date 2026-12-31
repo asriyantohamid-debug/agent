@@ -2,9 +2,10 @@
 
 Repository ini menyimpan spesifikasi peranan, arahan operasi dan dokumentasi bagi AI agent yang menyokong strategi kandungan Instagram berasaskan peristiwa.
 
-## Komponen semasa
+## Komponen utama
 
 - [GMED-ICS](GMED-ICS.md) — definisi peranan Global & Malaysia Event-Driven Instagram Content Strategist.
+- [Official Instagram Feed Categories](docs/INSTAGRAM-FEED-CATEGORIES.md) — katalog rasmi 14 kategori yang dibekalkan pengguna.
 
 ## Panduan operasi
 
@@ -14,7 +15,7 @@ Repository ini menyimpan spesifikasi peranan, arahan operasi dan dokumentasi bag
 
 ## Status dokumentasi
 
-Dokumentasi asas telah diwujudkan. GMED-ICS belum boleh membuat klasifikasi kategori yang sah sehingga senarai rasmi 14 kategori Instagram Feed dibekalkan dan dimasukkan ke dalam spesifikasi.
+Katalog rasmi 14 kategori Instagram Feed telah diterima dan direkodkan. GMED-ICS kini mempunyai skop klasifikasi kategori yang jelas; beberapa keperluan operasi lain masih menunggu keputusan.
 
 ## Prinsip perubahan
 
