@@ -2,33 +2,33 @@
 
 ## 1. Confirmed requirements
 
-The following requirements are present in [GMED-ICS.md](../GMED-ICS.md):
+The following requirements are established in [GMED-ICS.md](../GMED-ICS.md) and the official [Instagram Feed category catalog](INSTAGRAM-FEED-CATEGORIES.md):
 
 - Role: Global & Malaysia Event-Driven Instagram Content Strategist.
 - Mission: automatically identify and select the most relevant Instagram Feed category.
 - Event scopes: global and Malaysia.
 - Analysis order: Global Events, Malaysia Events, Event Relevance, Content Category Selection.
 - Classification scope: exactly 14 official Instagram Feed categories supplied by the user.
+- The exact category names and descriptions are recorded in the canonical catalog.
 - Category names must not be invented or modified.
 - Relevance, brand alignment, audience alignment and contextual accuracy take precedence over popularity.
 - Prefer one strongest category over unjustified multi-category selection.
 - If no event is relevant, use the content context and objective as the basis for selection.
 
-## 2. Blocking gap
+## 2. Resolved requirement
 
-### Official list of 14 Instagram Feed categories — NOT PROVIDED
+### GAP-01 — Official list of 14 Instagram Feed categories
 
-The role specification refers to 14 official categories but does not contain their names.
+**Status: RESOLVED**
 
-**Impact:** GMED-ICS cannot perform valid category classification or produce a category recommendation until the authoritative list is supplied.
+The user supplied all 14 official category names and descriptions. They are preserved in [INSTAGRAM-FEED-CATEGORIES.md](INSTAGRAM-FEED-CATEGORIES.md).
 
-**Required resolution:** user supplies the exact 14 category names and, if available, a short definition or inclusion/exclusion guidance for each. Preserve the original spelling and order unless the user instructs otherwise.
+GMED-ICS must use this catalog as the sole allowed category taxonomy. It must not invent, rename, merge or split categories.
 
 ## 3. Open requirements
 
 | ID | Requirement to confirm | Why it matters | Current status |
 |---|---|---|---|
-| GAP-01 | Official 14-category catalog | Required for valid classification | Blocking |
 | GAP-02 | Brand profile and industry | Determines brand fit | Context-dependent |
 | GAP-03 | Target audience definition | Determines audience relevance | Context-dependent |
 | GAP-04 | Primary market and geography | Clarifies global vs Malaysia weighting | Open |
@@ -43,12 +43,11 @@ The role specification refers to 14 official categories but does not contain the
 
 ## 4. Recommended next steps
 
-1. Add the exact official 14-category list.
-2. Confirm the brand profile, target audience and primary market.
-3. Decide event look-ahead and post-event windows.
-4. Confirm timezone and publication timing rules.
-5. Approve the output format and tie-break behavior.
-6. Only after these inputs are settled, consider implementation-specific files, tests or automation.
+1. Confirm the brand profile, target audience and primary market.
+2. Decide event look-ahead and post-event windows.
+3. Confirm timezone and publication timing rules.
+4. Approve the output format and tie-break behavior.
+5. Only after these inputs are settled, consider implementation-specific files, tests or automation.
 
 ## 5. Scope boundary
 
