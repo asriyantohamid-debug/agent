@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-Dokumen ini menerjemahkan peranan dalam [GMED-ICS.md](../GMED-ICS.md) kepada proses keputusan yang boleh diikuti secara konsisten. Ia tidak menggantikan definisi peranan atau senarai rasmi kategori.
+Dokumen ini menerjemahkan peranan dalam [GMED-ICS.md](../GMED-ICS.md) kepada proses keputusan yang boleh diikuti secara konsisten. Katalog kategori rasmi ialah [INSTAGRAM-FEED-CATEGORIES.md](INSTAGRAM-FEED-CATEGORIES.md).
 
 ## 2. Required inputs
 
@@ -13,7 +13,7 @@ Sebelum membuat keputusan, gunakan maklumat yang tersedia tentang:
 - target audience dan pasaran geografi;
 - platform dan format penerbitan;
 - tarikh penerbitan yang dirancang;
-- senarai rasmi 14 kategori Instagram Feed.
+- katalog rasmi 14 kategori Instagram Feed.
 
 Jangan mereka maklumat yang tiada. Jika sesuatu input penting tidak tersedia, nyatakan batasannya dan teruskan hanya jika keputusan masih boleh dibuat dengan bertanggungjawab.
 
@@ -55,7 +55,7 @@ Ikuti susunan analisis dalam GMED-ICS:
 1. **Global Events** — kenal pasti momentum global yang berpotensi relevan.
 2. **Malaysia Events** — kenal pasti momentum khusus Malaysia.
 3. **Event Relevance** — tapis calon berdasarkan jenama, audiens, industri, objektif dan ketepatan masa.
-4. **Content Category Selection** — bandingkan kategori yang sah daripada katalog rasmi dan pilih satu yang paling kuat.
+4. **Content Category Selection** — bandingkan kategori daripada katalog rasmi dan pilih satu yang paling kuat.
 
 Susunan keutamaan ini ialah susunan analisis, bukan arahan untuk memilih peristiwa global secara automatik. Relevansi sebenar tetap mengatasi populariti atau skop geografi.
 
@@ -74,12 +74,12 @@ Tolak calon yang hanya popular tetapi tidak mempunyai hubungan strategik yang je
 
 ## 6. Category selection
 
-- Rujuk hanya katalog rasmi 14 kategori.
+- Rujuk hanya 14 kategori dalam [katalog rasmi](INSTAGRAM-FEED-CATEGORIES.md).
+- Gunakan nama kategori tepat seperti yang disenaraikan.
 - Bandingkan kategori yang mempunyai hubungan munasabah dengan konteks.
 - Pilih satu kategori terbaik dan berikan justifikasi ringkas.
-- Jangan cipta kategori atau ubah label asal.
+- Jangan cipta, ubah, gabung atau pecahkan kategori.
 - Jika tiada kategori yang boleh disokong, nyatakan bahawa pemilihan belum dapat dibuat.
-- Jika katalog 14 kategori belum diberikan, hentikan pemilihan kategori dan minta katalog rasmi.
 
 ## 7. Recommended decision output
 
@@ -98,8 +98,6 @@ Gunakan format berikut apabila maklumat mencukupi:
 | Sources | Pautan sumber dan tarikh semakan |
 | Confidence | High, Medium atau Low berserta sebab |
 
-Jika kategori tidak dapat dipilih kerana katalog belum tersedia, gunakan status **BLOCKED — OFFICIAL CATEGORY CATALOG REQUIRED** dan jangan isi nama kategori rekaan.
-
 ## 8. Confidence guidance
 
 - **High** — fakta peristiwa disahkan daripada sumber berautoriti dan kesesuaian kategori jelas.
@@ -116,7 +114,6 @@ Tiada event look-ahead window atau post-event window ditetapkan dalam spesifikas
 
 ## 10. Failure and fallback behavior
 
-- **Missing category catalog:** hentikan klasifikasi dan minta senarai rasmi 14 kategori.
 - **Unverified event:** jangan bentangkan sebagai fakta; gugurkan atau labelkan dengan jelas.
 - **No relevant event:** gunakan konteks dan objektif kandungan sebagai asas pemilihan kategori.
 - **No defensible category:** nyatakan bahawa tiada kategori yang mempunyai justifikasi mencukupi.
